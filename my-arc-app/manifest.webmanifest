@@ -1,0 +1,15 @@
+{
+  "name": "MY ARC — عاداتي",
+  "short_name": "MY ARC",
+  "description": "تراكر عادات لرحلة 90 يوم",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f1ec",
+  "theme_color": "#62223b",
+  "icons": [
+    { "src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
